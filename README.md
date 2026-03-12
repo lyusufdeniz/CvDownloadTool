@@ -20,7 +20,7 @@ https://enhancv.com/resume/xxxxxxxxxxxxxxxx
 ### 3. Paste the URL Into the Tool
 
 Run the tool and paste the **Resume URL** when prompted, then press **Enter**.
-[![ff}](https://i.hizliresim.com/m73k59q.png)](https://hizliresim.com/m73k59q)
+
 ### 4. Get Your Bearer Token
 
 You need to copy your authentication token from the browser:
@@ -35,7 +35,7 @@ You need to copy your authentication token from the browser:
 ### 5. Paste the Bearer Token
 
 Paste the copied **JWT token** into the tool when it asks for the **Bearer Token**, then press **Enter**.
-
+[![ff}](https://i.hizliresim.com/m73k59q.png)](https://hizliresim.com/m73k59q)
 ### 6. Download Your Resume
 
 The tool will generate a **download link**.
