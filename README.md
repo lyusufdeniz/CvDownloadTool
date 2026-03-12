@@ -16,7 +16,7 @@ Example:
 ```
 https://enhancv.com/resume/xxxxxxxxxxxxxxxx
 ```
-[![ff}](https://i.hizliresim.com/pp6ikjz.png)](https://hizliresim.com/pp6ikjz)
+[![ff}](https://i.hizliresim.com/s4v7h5u.png)](https://hizliresim.com/s4v7h5u)
 ### 3. Paste the URL Into the Tool
 
 Run the tool and paste the **Resume URL** when prompted, then press **Enter**.
